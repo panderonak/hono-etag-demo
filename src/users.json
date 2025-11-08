@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "isActive": true,
+      "roles": ["admin", "editor"]
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "isActive": false,
+      "roles": ["viewer"]
+    },
+    {
+      "id": 3,
+      "name": "Charlie Brown",
+      "email": "charlie.brown@example.com",
+      "isActive": true,
+      "roles": ["editor", "viewer"]
+    },
+    {
+      "id": 4,
+      "name": "Mikasa Ackerman",
+      "email": "mikasa.ackerman@example.com",
+      "isActive": true,
+      "roles": ["editor", "viewer"]
+    }
+  ]
+}
